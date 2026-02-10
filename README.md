@@ -1,73 +1,58 @@
-# React + TypeScript + Vite
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🎨 Loja Admin - Gestão Visual de Produtos
 
-Currently, two official plugins are available:
+Um Dashboard moderno e intuitivo construído para oferecer controle total sobre o catálogo de produtos, com foco em experiência do usuário (UX) e performance.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🏗️ Arquitetura Front-end
 
-## React Compiler
+Interface: Construída com Tailwind CSS para um design responsivo e Mobile-First.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Lógica de Estado: React Hooks (useState, useEffect) para gestão de ciclo de vida e dados.
 
-## Expanding the ESLint configuration
+Comunicação: Axios para integração assíncrona com a API .NET.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Navegação: React Router DOM para Single Page Application (SPA) fluida.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+📱 Responsividade & UX
+O sistema foi adaptado sob os princípios da 3 corações:
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+📱 Mobile: Layout em coluna única, botões de ação (Ver/Excluir) otimizados para toque.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+🖥️ Desktop: Grid system para visualização ampla dos produtos e menu lateral intuitivo.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Limpeza Visual: Removidos botões redundantes para foco na tarefa principal.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+📸 Demonstração do Projeto
+Interface de Listagem:
+<img width="1583" height="414" alt="image" src="https://github.com/user-attachments/assets/d98c7c00-a0a5-46cc-bd33-f918fc8ed939" />
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Interface para Adicionar:
+<img width="1250" height="647" alt="image" src="https://github.com/user-attachments/assets/381d1f0b-65cb-45a3-b36d-7189663ea97b" />
+
+Interface de Edição:
+<img width="1299" height="624" alt="image" src="https://github.com/user-attachments/assets/6875e116-a2d4-4066-8786-de9e7514b36f" />
+
+
+🚀 Funcionalidades
+
+📋 Implementadas
+✅ Listagem dinâmica com Cards interativos.
+✅ Formulários validados para Criação e Edição.
+✅ Modal de confirmação para exclusão segura.
+✅ Navegação entre rotas sem refresh de página.
+✅ Tratamento de Loading States com spinners animados.
+
+🛠 Tecnologias Utilizadas
+Framework: React + Vite
+Linguagem: TypeScript (Tipagem Estrita)
+Estilização: Tailwind CSS
+Ícones: Lucide / Heroicons
+
+🚀 Como Executar
+1. Instalar dependências:
+   ```bash
+   npm install
